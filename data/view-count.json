@@ -1,18 +1,18 @@
 {
-  "total_views": 436667,
+  "total_views": 436701,
   "breakdown": {
     "youtube": {
-      "views": 133102,
+      "views": 133109,
       "video_count": 312
     },
     "sproutvideo": {
-      "plays": 6795,
+      "plays": 6822,
       "video_count": 318
     },
     "instagram": {
       "views": 296770,
-      "note": "105,764 legacy baseline (pre-2023, API-inaccessible episodes) + 191,006 live API total = 296,770; 132 tagged videos indexed live (0 newly found this run); full history scan complete (walked back to 2015); NEW matches found during backfill this run (by type): {}; matches seen during front-check (mostly re-seeing already-known posts, by type): {'VIDEO': 8}; posts with no view-count available (still counted in the list, contribute 0 views): 2"
+      "note": "105,764 legacy baseline (pre-2023, API-inaccessible episodes) + 191,006 live API total = 296,770; 132 tagged videos indexed live (0 newly found this run); full history scan complete (walked back to 2015); NEW matches found during backfill this run (by type): {}; matches seen during front-check (mostly re-seeing already-known posts, by type): {'VIDEO': 7}; posts with no view-count available (still counted in the list, contribute 0 views): 2"
     }
   },
-  "updated_at": "2026-12-01T05:17:35.576124+00:00"
+  "updated_at": "2026-12-02T00:39:32.872130+00:00"
 }
