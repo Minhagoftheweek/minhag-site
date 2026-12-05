@@ -1,8 +1,8 @@
 {
-  "total_views": 437064,
+  "total_views": 437068,
   "breakdown": {
     "youtube": {
-      "views": 133172,
+      "views": 133176,
       "video_count": 312
     },
     "sproutvideo": {
@@ -14,5 +14,5 @@
       "note": "105,764 legacy baseline (pre-2023, API-inaccessible episodes) + 191,045 live API total = 296,809; 132 tagged videos indexed live (0 newly found this run); full history scan complete (walked back to 2015); NEW matches found during backfill this run (by type): {}; matches seen during front-check (mostly re-seeing already-known posts, by type): {'VIDEO': 7}; posts with no view-count available (still counted in the list, contribute 0 views): 2"
     }
   },
-  "updated_at": "2026-12-05T05:03:36.103581+00:00"
+  "updated_at": "2026-12-05T14:51:31.013552+00:00"
 }
