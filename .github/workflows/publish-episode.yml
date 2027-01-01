@@ -22,8 +22,18 @@ jobs:
         with:
           python-version: "3.12"
 
+      # Installed from Ubuntu's own package servers, with retries. The old
+      # third-party download action failed once (Ep. 311, 2027-01-01) and
+      # stopped the whole publish.
       - name: Install ffmpeg
-        uses: FedericoCarboni/setup-ffmpeg@v3
+        run: |
+          for i in 1 2 3 4 5; do
+            command -v ffmpeg >/dev/null && break
+            sudo apt-get update && sudo apt-get install -y ffmpeg && break
+            echo "ffmpeg install attempt $i failed, retrying..."
+            sleep $((i * 15))
+          done
+          ffmpeg -version | head -1
 
       - name: Install Python packages
         run: pip install --quiet opencv-python-headless
